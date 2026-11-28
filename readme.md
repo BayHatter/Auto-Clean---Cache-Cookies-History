@@ -45,6 +45,8 @@ Get Auto Clean from your browser's official extension store:
 
 ## Screenshots
 ![Auto-Clean---Cache-Cookies-History Screenshot](https://raw.githubusercontent.com/BayHatter/Auto-Clean---Cache-Cookies-History/main/Screenshot_1.png)
+![Auto-Clean---Cache-Cookies-History Screenshot](https://raw.githubusercontent.com/BayHatter/Auto-Clean---Cache-Cookies-History/main/Screenshot_2.png)
+![Auto-Clean---Cache-Cookies-History Screenshot](https://raw.githubusercontent.com/BayHatter/Auto-Clean---Cache-Cookies-History/main/Screenshot_3.png)
 
 ### Auto Clean Extension
 
