@@ -44,7 +44,7 @@ Get Auto Clean from your browser's official extension store:
 - **Edge:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mehedfdejkeghilkncpbpcgbkmbnbbpp)
 
 ## Screenshots
-(https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_1.png)
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_1.png)
 
 ### Auto Clean Extension
 
