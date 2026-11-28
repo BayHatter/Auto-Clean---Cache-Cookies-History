@@ -39,8 +39,8 @@ Auto Clean is being made available for:
 
 Get Auto Clean from your browser's official extension store:
 
-- **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Chrome:** [Chrome Store Extension](https://chromewebstore.google.com/detail/auto-clean-cache-cookies/iclkhmhegabdcecfadnbbohdojodejmp)
+- **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/auto-clean-cache-cooki-history/)
 - **Edge:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mehedfdejkeghilkncpbpcgbkmbnbbpp)
 
 ## Screenshots
